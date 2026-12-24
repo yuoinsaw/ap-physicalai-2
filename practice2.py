@@ -16,7 +16,7 @@ jax.config.update("jax_default_matmul_precision", "highest")
 
 # --- Параметры запуска (аналог аргументов CLI из train.py) ---
 NUM_ENVS = 4096
-MAX_ITERS = 500 if EXP_NAME == "max_iters_500" else 1001
+MAX_ITERS = 500 if os.environ["RUN_NAME"] == "max_iters_500" else 1001
 SAVE_INTERVAL = 50
 SEED = 1
 EXP_NAME = os.environ["RUN_NAME"]
