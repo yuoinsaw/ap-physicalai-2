@@ -1,4 +1,3 @@
-"""Run from /workspace with python3 -u logs/evaluate.py after training."""
 from pathlib import Path
 import sys,os,shutil,csv,time
 sys.path.insert(0,os.getcwd())

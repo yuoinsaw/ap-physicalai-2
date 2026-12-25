@@ -1,5 +1,3 @@
-"""Встроенные config.py + train.py для Colab (без внешнего репозитория)."""
-
 import json
 import os
 import time
