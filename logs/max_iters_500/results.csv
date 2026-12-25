@@ -1,0 +1,2 @@
+run,model,x,y,noise,n,grasps,successes,SR_percent,mean_reward,lifts10
+max_iters_500,499,,,0.0,10,10,9,90.0,1424.944,10

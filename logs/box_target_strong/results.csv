@@ -1,0 +1,2 @@
+run,model,x,y,noise,n,grasps,successes,SR_percent,mean_reward,lifts10
+box_target_strong,1000,,,0.0,10,10,10,100.0,1422.447,10

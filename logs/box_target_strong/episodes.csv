@@ -1,0 +1,11 @@
+run,model,episode,reward,min_distance_m,max_z_m,grasp,final_error_m,success
+box_target_strong,1000,1,1485.283,0.00467,0.26711,1,0.00317,1
+box_target_strong,1000,2,1548.902,0.00874,0.41712,1,0.00812,1
+box_target_strong,1000,3,1529.462,0.00068,0.33252,1,0.0083,1
+box_target_strong,1000,4,1367.582,0.00318,0.25346,1,0.0132,1
+box_target_strong,1000,5,1596.983,0.006,0.31233,1,0.006,1
+box_target_strong,1000,6,1627.667,0.00146,0.29223,1,0.00538,1
+box_target_strong,1000,7,1474.781,0.01146,0.32636,1,0.00521,1
+box_target_strong,1000,8,1442.6,0.00171,0.39036,1,0.01032,1
+box_target_strong,1000,9,579.127,0.01217,0.4146,1,0.0046,1
+box_target_strong,1000,10,1572.083,0.00152,0.34085,1,0.01134,1
